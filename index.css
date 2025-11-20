@@ -291,7 +291,7 @@ ul a{
     align-items: center;
     justify-content: center;
 }
-.logo{
+.flogo{
     background-image: url("/images/Amazon_Logo_1.png");
     background-size: contain;
     background-repeat: no-repeat;
